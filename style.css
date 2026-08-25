@@ -1,0 +1,301 @@
+/* 라라플레르 — 공통 스타일
+   "꽃향기와 커피가 머무는 치유의 공간"
+   따뜻한 파스텔 · 정갈한 세리프 · 넉넉한 여백 */
+
+@font-face {
+  font-family: 'JoseonGulim';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@1.0/ChosunGu.woff') format('woff');
+  font-weight: normal;
+  font-display: swap;
+}
+
+:root {
+  --ink:        #3b3130;   /* 따뜻한 먹색 — 붉은기 */
+  --ink-soft:   #74625f;
+  --ink-faint:  #b1a09e;
+  --paper:      #fdf5f5;   /* 페이지 바탕 — 연한 핑크 */
+  --card:       #ffffff;
+  --paper-warm: #fdf7f6;
+  --footer-bg:  #f8e8e8;
+  --line:       #f0dedd;
+  --shadow:     0 1px 2px rgba(150,95,95,0.05), 0 8px 24px rgba(150,95,95,0.045);
+
+  /* 따뜻한 파스텔 — 가게에 실제로 있는 것에서 */
+  --hydrangea:  #cdbcdf;  /* 수국 — 라일락 */
+  --rose:       #e3a9ad;  /* 장미 — 웜 로즈 */
+  --delphinium: #b8aed8;  /* 델피늄 */
+  --chrys:      #f0dcab;  /* 소국 — 버터 */
+  --coffee:     #c9a98f;  /* 커피 — 클레이 */
+  --leaf:       #bac7a9;  /* 잎 — 세이지 */
+
+  /* 정갈한 세리프를 본문까지 */
+  --font-serif: 'Gowun Batang', 'Nanum Myeongjo', 'JoseonGulim', Batang, Georgia, serif;
+  --font-sans: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic',
+               'Apple SD Gothic Neo', 'Segoe UI', sans-serif;
+
+  --wrap: 800px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: 17px;
+  line-height: 1.95;
+  letter-spacing: -0.005em;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 26px; }
+
+/* ── 헤더 ────────────────────────────── */
+header.site {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(253,245,245,0.88);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+header.site .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; min-height: 66px; flex-wrap: wrap;
+}
+.brand {
+  font-size: 18px; letter-spacing: 0.03em; font-weight: 700;
+  color: var(--ink); text-decoration: none; white-space: nowrap;
+}
+.brand::before {
+  content: "";
+  display: inline-block;
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--rose); margin-right: 9px; vertical-align: 2px;
+}
+nav.site { display: flex; gap: 4px; }
+nav.site a {
+  font-family: var(--font-sans);
+  font-size: 13.5px; color: var(--ink-soft); text-decoration: none;
+  padding: 7px 13px; border-radius: 999px; transition: .18s;
+}
+nav.site a:hover { background: rgba(255,255,255,0.75); color: var(--ink); }
+nav.site a[aria-current="page"] { background: var(--rose); color: #5c3036; }
+
+/* ── 섹션 · 여백의 미 ────────────────── */
+main { padding-bottom: 60px; }
+section { padding: 88px 0; border-top: 1px solid var(--line); }
+section.first { border-top: 0; }
+
+/* 영역별 바탕 — 따뜻한 파스텔 띠 */
+.band-cream  { background: #fbeae8; }  /* 피치 핑크 */
+.band-coffee { background: #f8e6e3; }  /* 로즈 클레이 */
+.band-leaf   { background: #f7ebe9; }  /* 옅은 살구 */
+.band-blue   { background: #f6eef6; }  /* 핑크 라일락 */
+.band-rose   { background: #fbe6ea; }  /* 블러시 */
+
+body.page-white { background: #fdf5f5; }
+body.page-white header.site { background: rgba(253,245,245,0.9); }
+
+/* 색 띠가 경계를 대신하므로 선은 지운다 */
+section[class*="band-"],
+section[class*="band-"] + section { border-top-color: transparent; }
+
+/* ── 글자 · 가독성 ───────────────────── */
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 11.5px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--ink-faint); margin: 0 0 18px;
+}
+h1, h2, h3, h4 { font-family: var(--font-serif); letter-spacing: -0.015em; }
+h2 {
+  font-size: clamp(25px, 5.2vw, 31px); font-weight: 700;
+  margin: 0 0 30px; line-height: 1.55;
+}
+h3 { font-size: 21px; font-weight: 700; margin: 0 0 10px; line-height: 1.6; }
+p { margin: 0 0 20px; }
+p:last-child { margin-bottom: 0; }
+.lead { font-size: 17.5px; color: var(--ink-soft); }
+.muted { color: var(--ink-soft); }
+.small { font-size: 14.5px; }
+
+/* ── 첫 화면 히어로 ──────────────────── */
+.hero { padding: 118px 0 92px; text-align: center; border-top: 0; }
+.hero h1 {
+  font-size: clamp(38px, 8.5vw, 58px); font-weight: 700;
+  margin: 0 0 18px; line-height: 1.3;
+}
+.nb { white-space: nowrap; }
+.hydrangea-mark {
+  width: 0.86em; height: 0.86em;
+  display: inline-block; vertical-align: -0.14em;
+  margin-left: 0.16em;
+}
+.coffee-mark {
+  width: 1.05em; height: 1.05em;
+  display: inline-block; vertical-align: -0.22em;
+  margin-left: 0.28em;
+}
+.hero .sub {
+  font-family: var(--font-sans);
+  font-size: 12px; letter-spacing: 0.24em;
+  color: var(--ink-faint); margin: 0 0 30px;
+}
+/* 슬로건 */
+.hero .slogan {
+  font-size: clamp(17px, 4vw, 21px);
+  color: var(--ink-soft); margin: 0; line-height: 1.8;
+}
+.hero .oneline {
+  font-size: clamp(19px, 4.6vw, 25px); font-weight: 700;
+  line-height: 1.8; color: var(--ink); margin: 0 auto; max-width: 540px;
+}
+.hero .oneline em { font-style: normal; box-shadow: inset 0 -0.45em 0 var(--chrys); }
+
+/* 꽃잎 구분선 */
+.petals { display: flex; justify-content: center; gap: 9px; margin: 38px 0; }
+.petals:last-child { margin-bottom: 0; }
+.petals i { width: 9px; height: 9px; border-radius: 50% 50% 50% 0; display: block; transform: rotate(45deg); }
+.petals i:nth-child(1) { background: var(--rose); }
+.petals i:nth-child(2) { background: var(--hydrangea); }
+.petals i:nth-child(3) { background: var(--chrys); }
+.petals i:nth-child(4) { background: var(--delphinium); }
+
+/* ── 가게 풍경 그림 ──────────────────── */
+.scene { margin: 0; }
+.scene svg {
+  width: 100%; height: auto; display: block;
+  border-radius: 22px; border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.scene figcaption {
+  text-align: center; font-size: 14px; color: var(--ink-faint); margin-top: 16px;
+}
+
+/* ── 표 ──────────────────────────────── */
+table { width: 100%; border-collapse: collapse; font-size: 16px; }
+table th, table td { text-align: left; padding: 16px 4px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table th { font-weight: 700; color: var(--ink-soft); width: 34%; }
+table td.price { text-align: right; white-space: nowrap; color: var(--ink); font-weight: 700; }
+
+/* ── 메뉴 카드 ───────────────────────── */
+.menucards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.mcard {
+  background: var(--card); border: 1px solid var(--line); border-radius: 22px;
+  padding: 32px 24px 30px; text-align: center; box-shadow: var(--shadow);
+  display: flex; flex-direction: column;
+}
+.mcard .icon { width: 68px; height: 68px; margin: 0 auto 18px; display: block; }
+.mcard h3 { font-size: 20px; margin-bottom: 12px; }
+.mcard p { font-size: 15px; color: var(--ink-soft); line-height: 1.85; margin: 0 0 18px; flex: 1; }
+.mcard .price { font-size: 17px; font-weight: 700; color: var(--ink); }
+.group-label {
+  font-family: var(--font-sans);
+  font-size: 12px; letter-spacing: 0.16em; color: var(--ink-faint);
+  margin: 60px 0 22px; text-align: center;
+}
+
+/* 잔 이야기 */
+.cupnote {
+  display: flex; gap: 22px; align-items: center;
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 20px; padding: 26px 28px; margin-top: 30px;
+  box-shadow: var(--shadow);
+}
+.cupnote svg { flex: 0 0 auto; }
+.cupnote p { font-size: 15px; color: var(--ink-soft); margin: 0; }
+
+/* 추천 조합 */
+.sets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.set { border-radius: 20px; padding: 26px 22px; border: 1px solid var(--line); }
+.set:nth-child(1) { background: #f5eef8; border-color: #e6dcf0; }
+.set:nth-child(2) { background: #fbe3e8; border-color: #f2d0d7; }
+.set:nth-child(3) { background: #fbf0e2; border-color: #eedec5; }
+.set h3 { font-size: 18px; margin-bottom: 8px; }
+.set .combo { font-size: 15px; color: var(--ink-soft); margin: 0 0 12px; }
+.set .price { font-size: 18px; font-weight: 700; }
+.set .why { font-size: 14px; color: var(--ink-faint); margin-top: 12px; }
+
+/* ── 구독 ────────────────────────────── */
+.subscribe {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 22px; padding: 40px 30px; text-align: center;
+  box-shadow: var(--shadow);
+}
+.subscribe .row { display: flex; gap: 9px; max-width: 450px; margin: 24px auto 14px; }
+.subscribe input {
+  flex: 1; min-width: 0; font-family: var(--font-sans); font-size: 15px;
+  padding: 14px 18px; border: 1px solid var(--line); border-radius: 999px;
+  background: #fff; color: var(--ink); outline: none;
+}
+.subscribe input:focus { border-color: var(--hydrangea); }
+.subscribe button {
+  font-family: var(--font-sans); font-size: 14.5px; padding: 14px 24px; white-space: nowrap;
+  border: 0; border-radius: 999px; cursor: pointer;
+  background: var(--ink); color: #fff; transition: .18s;
+}
+.subscribe button:hover { background: #554745; }
+.subscribe .done { font-size: 17px; margin: 20px 0 0; }
+.subscribe .note { font-family: var(--font-sans); font-size: 13.5px; color: var(--ink-faint); margin: 0; line-height: 1.8; }
+
+/* ── 푸터 ────────────────────────────── */
+footer.site { border-top: 1px solid var(--line); background: var(--footer-bg); padding: 64px 0 76px; }
+.footcols { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: start; }
+footer.site h4 { font-size: 17px; font-weight: 700; margin: 0 0 16px; }
+footer.site table { font-size: 15px; }
+footer.site table th, footer.site table td { padding: 11px 4px; border-bottom: 1px solid #eedcdb; }
+footer.site table th { width: 40%; }
+footer.site a { color: var(--ink-soft); }
+
+/* 영업시간은 따로 박스로 묶어 눈에 걸리게 */
+.hours-box {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 20px; padding: 28px 26px; box-shadow: var(--shadow);
+}
+.hours-box table td { font-weight: 700; }
+.hours-note {
+  font-family: var(--font-sans);
+  font-size: 13.5px; color: var(--ink-faint); margin-top: 18px; line-height: 1.85;
+}
+.contact-box { padding: 28px 6px; }
+.copyright {
+  font-family: var(--font-sans);
+  margin-top: 48px; font-size: 12.5px; color: var(--ink-faint); text-align: center;
+}
+
+/* ── [지어냄] 표시 토글 ──────────────── */
+.fic { position: relative; }
+body.show-fic .fic {
+  background: rgba(240,220,171,0.45);
+  box-shadow: 0 0 0 3px rgba(240,220,171,0.45);
+  border-radius: 3px;
+}
+body.show-fic .fic[data-note]::after {
+  content: "지어냄 · " attr(data-note);
+  display: inline-block; margin-left: 7px; vertical-align: 1px;
+  font-family: var(--font-sans); font-size: 10.5px; letter-spacing: 0.04em;
+  color: #6f5f2c; background: #f9f0d6; border: 1px solid #e6d6a8;
+  padding: 1px 7px; border-radius: 999px; white-space: nowrap; line-height: 1.7;
+}
+#ficToggle {
+  position: fixed; right: 18px; bottom: 18px; z-index: 90;
+  font-family: var(--font-sans); font-size: 12.5px; padding: 10px 16px;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: rgba(255,255,255,0.94); backdrop-filter: blur(8px);
+  color: var(--ink-soft); cursor: pointer; box-shadow: 0 2px 14px rgba(0,0,0,0.07);
+}
+#ficToggle:hover { color: var(--ink); }
+body.show-fic #ficToggle { background: var(--chrys); border-color: #e0cb93; color: #6a5a26; }
+
+/* ── 반응형 ──────────────────────────── */
+@media (max-width: 760px) {
+  .menucards, .sets { grid-template-columns: 1fr; }
+  .footcols { grid-template-columns: 1fr; gap: 20px; }
+  .contact-box { padding: 4px; }
+  .cupnote { flex-direction: column; align-items: flex-start; text-align: left; }
+  section { padding: 62px 0; }
+  .hero { padding: 78px 0 60px; }
+  body { font-size: 16.5px; }
+  header.site .wrap { min-height: 58px; padding-top: 9px; padding-bottom: 9px; }
+}

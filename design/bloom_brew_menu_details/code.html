@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bloom &amp; Brew - 메뉴</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Noto+Serif:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed": "#eaddfc",
+                      "primary-container": "#e89b86",
+                      "error": "#ba1a1a",
+                      "on-primary-container": "#693223",
+                      "surface-container-high": "#eae8e3",
+                      "primary": "#8b4e3c",
+                      "surface-bright": "#fbf9f4",
+                      "on-secondary-container": "#556852",
+                      "outline": "#85736e",
+                      "tertiary-container": "#b5a9c6",
+                      "on-primary-fixed-variant": "#6f3727",
+                      "surface": "#fbf9f4",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-low": "#f5f3ee",
+                      "on-error": "#ffffff",
+                      "on-surface": "#1b1c19",
+                      "on-secondary-fixed-variant": "#394b38",
+                      "tertiary-fixed-dim": "#cec1df",
+                      "on-secondary-fixed": "#0f1f0f",
+                      "surface-container": "#f0eee9",
+                      "surface-container-highest": "#e4e2dd",
+                      "primary-fixed": "#ffdbd1",
+                      "on-primary": "#ffffff",
+                      "on-primary-fixed": "#380d03",
+                      "on-background": "#1b1c19",
+                      "inverse-primary": "#ffb5a0",
+                      "error-container": "#ffdad6",
+                      "surface-tint": "#8b4e3c",
+                      "on-tertiary-fixed": "#1f182e",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary": "#645a74",
+                      "on-secondary": "#ffffff",
+                      "secondary": "#51634e",
+                      "on-tertiary-fixed-variant": "#4c435b",
+                      "secondary-fixed-dim": "#b8ccb3",
+                      "secondary-container": "#d1e6cb",
+                      "on-tertiary-container": "#463d56",
+                      "surface-dim": "#dbdad5",
+                      "secondary-fixed": "#d3e8ce",
+                      "primary-fixed-dim": "#ffb5a0",
+                      "outline-variant": "#d8c2bc",
+                      "inverse-surface": "#30312e",
+                      "on-surface-variant": "#53433f",
+                      "surface-variant": "#e4e2dd",
+                      "inverse-on-surface": "#f2f1ec",
+                      "on-error-container": "#93000a",
+                      "background": "#fbf9f4"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "20px",
+                      "gutter": "24px",
+                      "container-max": "1200px",
+                      "unit": "8px",
+                      "section-gap": "80px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Be Vietnam Pro"
+                      ],
+                      "display-lg": [
+                              "Noto Serif"
+                      ],
+                      "headline-md": [
+                              "Noto Serif"
+                      ],
+                      "label-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Be Vietnam Pro"
+                      ],
+                      "display-lg-mobile": [
+                              "Noto Serif"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "label-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex flex-col pt-16 pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface w-full top-0 sticky z-50 flex items-center justify-between px-margin-mobile py-4">
+<button class="text-on-surface-variant hover:opacity-80 transition-opacity scale-95 duration-200">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md-mobile text-primary dark:text-primary-fixed-dim font-bold tracking-tight">Bloom &amp; Brew</h1>
+<button class="text-on-surface-variant hover:opacity-80 transition-opacity scale-95 duration-200">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</header>
+<main class="flex-grow max-w-container-max mx-auto w-full px-margin-mobile md:px-gutter">
+<!-- Monthly Special -->
+<section class="mt-8 mb-12 relative rounded-2xl overflow-hidden bg-surface-container-low flex flex-col md:flex-row items-center justify-center p-8 md:p-12 shadow-[0px_10px_30px_rgba(232,155,134,0.08)]">
+<div class="md:w-1/2 flex flex-col items-start gap-4 z-10 relative">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest bg-primary-container/20 px-3 py-1 rounded-full">Monthly Special</span>
+<h2 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">Spring Blossom Tea Set</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">따뜻한 봄기운을 가득 담은 벚꽃 블렌딩 티와 달콤한 수제 디저트, 그리고 작은 미니 부케가 함께 제공되는 시즌 한정 세트입니다.</p>
+<p class="font-headline-md text-headline-md text-primary mt-2">₩ 28,000</p>
+</div>
+<div class="md:w-1/2 mt-8 md:mt-0 relative flex justify-center items-center">
+<div class="w-full max-w-[300px] aspect-square rounded-[100px_100px_0_0] overflow-hidden shadow-lg relative">
+<img class="w-full h-full object-cover" data-alt="A beautifully styled flat lay photograph of a Spring Blossom Tea Set. The set includes a delicate ceramic teacup filled with pale pink tea, next to a small wooden board presenting artisan scones and jam. A petite, elegantly tied bouquet of fresh spring flowers (ranunculus and cherry blossoms) rests beside it. The lighting is soft, warm, and natural, creating a peaceful, contemporary soft-minimalist cafe sanctuary atmosphere. The background is a clean, textured light neutral surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5_c5xyvCvUSTbpeqj3XrlcM5Nq20rs9kXF1h6KjmaAMDt2p6i4Q4bzG_oG-fwWeBOg5hsdBoS4WA9806FtCYsAX4DKruZhwz9ZkABbYQaveE_6k-QHZBGgXGJTnKxWGYRnldfAuIJfohX__fZUQJKG1L-qg2M028rOUZOQl-td4vNCDQcrvUYRUM7nECdzWEA50PPmZdljmRU5R6d26ImzfkV9GPBrDk967yO8RficOaT8w1vryI"/>
+</div>
+</div>
+</section>
+<!-- Category Tabs -->
+<nav class="flex overflow-x-auto gap-4 py-4 mb-8 no-scrollbar border-b border-surface-variant">
+<button class="font-label-sm text-label-sm px-6 py-2 rounded-full bg-primary-container text-on-primary-container whitespace-nowrap shadow-sm transition-all hover:bg-primary-container/80">Coffee (커피)</button>
+<button class="font-label-sm text-label-sm px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant whitespace-nowrap transition-all hover:bg-surface-container-highest">Tea (차)</button>
+<button class="font-label-sm text-label-sm px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant whitespace-nowrap transition-all hover:bg-surface-container-highest">Dessert (디저트)</button>
+<button class="font-label-sm text-label-sm px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant whitespace-nowrap transition-all hover:bg-surface-container-highest">Flower (꽃)</button>
+</nav>
+<!-- Menu List (Coffee) -->
+<section class="mb-section-gap">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-6 border-l-4 border-primary-container pl-3">Coffee</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Item 1 -->
+<div class="flex gap-4 p-4 rounded-xl bg-surface-container-lowest shadow-[0px_4px_15px_rgba(232,155,134,0.03)] hover:shadow-[0px_10px_30px_rgba(232,155,134,0.08)] transition-shadow duration-300">
+<img class="w-24 h-24 rounded-lg object-cover bg-surface-variant shrink-0" data-alt="A close-up, high-quality photograph of a Rose Latte in a minimalist glass cup. The latte features beautiful latte art with a dusting of pink rose petal powder. The drink sits on a light wooden saucer on a pristine white marble table. The background is softly blurred (bokeh), showing hints of a bright, airy botanical cafe interior. Warm, diffused natural light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAw2oJd8-DGY7bQgH7SQ5z5tFxjtQnMDtx8Wc9Hcy0K47IqWF4ngpdrfQH1tFyTJa38OzoYjIlhtwYHRPyUG3FYEUXs_YT2512lBTCjo2rj6PtIiWj1Iul_hgr6P1g-GFrPSikR-kGG4nCO5How392tl23sac0Tcax7Vo3-Fq08vHeosZN56PkV7B1kBKC-ZVM3gfQkM0AnAwThuHsyBQkhhm6nuvcP8hmnUzlLKxZosyvkqloC_Q"/>
+<div class="flex flex-col justify-center w-full">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-body-md text-body-md font-semibold text-on-surface">Rose Latte</h4>
+<span class="font-label-sm text-label-sm text-primary">₩ 6,500</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-2">로즈 라테</p>
+<p class="text-[14px] text-on-surface-variant leading-relaxed line-clamp-2">은은한 장미 향이 감도는 시그니처 카페 라테입니다. 유기농 장미 시럽을 사용합니다.</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-4 p-4 rounded-xl bg-surface-container-lowest shadow-[0px_4px_15px_rgba(232,155,134,0.03)] hover:shadow-[0px_10px_30px_rgba(232,155,134,0.08)] transition-shadow duration-300">
+<div class="w-24 h-24 rounded-lg bg-surface-container-highest shrink-0 flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-4xl opacity-50">local_cafe</span>
+</div>
+<div class="flex flex-col justify-center w-full">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-body-md text-body-md font-semibold text-on-surface">Americano</h4>
+<span class="font-label-sm text-label-sm text-primary">₩ 5,000</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-2">아메리카노</p>
+<p class="text-[14px] text-on-surface-variant leading-relaxed line-clamp-2">산미가 적고 고소한 견과류 풍미가 특징인 하우스 블렌드 에스프레소 워터.</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex gap-4 p-4 rounded-xl bg-surface-container-lowest shadow-[0px_4px_15px_rgba(232,155,134,0.03)] hover:shadow-[0px_10px_30px_rgba(232,155,134,0.08)] transition-shadow duration-300">
+<img class="w-24 h-24 rounded-lg object-cover bg-surface-variant shrink-0" data-alt="A macro shot of a rich Vanilla Bean Latte being poured. Tiny black specks of real vanilla bean are visible in the creamy microfoam. Served in a minimalist, earthy ceramic mug resting on a linen coaster. Soft-minimalist aesthetic with calming, warm natural light gently illuminating the scene against a soft neutral background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9rWC4XtFZyBsqGi9Bjp7RXPTHSWvTYwL86Kn10ILh654w-f2XdxvTjQX6qSUYQ6f2AfSi7WmeUKkaJWX9YCASQUt8EH7YORV3vTcceKyr_XB_tFE4xHmQd_nr61Q2d-B0cQX294JlOobBDPCC0x7vqusj2NT-9bU6okVu5fSUJ3iw-wVyky-JJhOsuGSQa-6SxArdtFakkO1pnyPtwJXhIqHR2a7fGcDYgY4SbK2je_o16pcVRLY"/>
+<div class="flex flex-col justify-center w-full">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-body-md text-body-md font-semibold text-on-surface">Vanilla Bean Latte</h4>
+<span class="font-label-sm text-label-sm text-primary">₩ 6,000</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-2">바닐라 빈 라테</p>
+<p class="text-[14px] text-on-surface-variant leading-relaxed line-clamp-2">마다가스카르산 진짜 바닐라 빈을 듬뿍 넣어 끓인 수제 시럽으로 만듭니다.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu List (Dessert - Preview) -->
+<section class="mb-section-gap">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-6 border-l-4 border-primary-container pl-3">Dessert</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Item 1 -->
+<div class="flex gap-4 p-4 rounded-xl bg-surface-container-lowest shadow-[0px_4px_15px_rgba(232,155,134,0.03)] hover:shadow-[0px_10px_30px_rgba(232,155,134,0.08)] transition-shadow duration-300">
+<img class="w-24 h-24 rounded-lg object-cover bg-surface-variant shrink-0" data-alt="A top-down view of freshly baked artisan scones resting on a cooling rack. The scones are golden-brown and rustic. Beside them is a small glass jar of clotted cream and a silver spoon with a dollop of strawberry jam. The setting implies a peaceful morning in a sunlit, soft-minimalist cafe kitchen with subtle botanical elements in the blurred background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0E6W8Btuin4M6a9DKqulKhyUXiHqjFoy6y3JowjOrV3lUCEq38awXqwjiENB9JPxauBB9embxm8R-7iejhnAMjTKFL9YQNAlq7PqU5QUvaafShsSa38Qu8PzOqjYLsVBApqfOx6PcAVKNMztG2asK-u2LsGKLo8mpGMdjdHRVVxdZWTMEcvrew8Q7EX-id1um5WHa33qbAlDhXeUocGdLcRGInjkhgbr_opoo1KFn8MvyPsPbxzw"/>
+<div class="flex flex-col justify-center w-full">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-body-md text-body-md font-semibold text-on-surface">Handmade Scone</h4>
+<span class="font-label-sm text-label-sm text-primary">₩ 4,500</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-2">수제 스콘</p>
+<p class="text-[14px] text-on-surface-variant leading-relaxed line-clamp-2">프랑스산 고메 버터를 사용하여 매일 아침 구워내는 겉바속촉 클래식 스콘.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container w-full mt-section-gap flex flex-col items-center gap-4 py-10 px-margin-mobile text-center hidden md:flex">
+<h2 class="font-headline-md text-headline-md text-primary">Bloom &amp; Brew</h2>
+<div class="flex gap-6">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors opacity-80" href="#">Our Story</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors opacity-80" href="#">Contact Us</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors opacity-80" href="#">Privacy</a>
+</div>
+<p class="font-body-md text-body-md text-secondary dark:text-secondary-fixed mt-4">© 2024 Bloom &amp; Brew Sanctuary</p>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="bg-white/80 dark:bg-surface-container-highest/80 fixed bottom-0 w-full z-50 backdrop-blur-md shadow-[0px_-10px_30px_rgba(232,155,134,0.08)] flex justify-around items-center h-16 px-4 pb-safe md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container/20 text-on-primary-container rounded-full px-4 py-1 hover:text-primary transition-colors scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">local_cafe</span>
+<span class="font-label-sm text-label-sm mt-1">Menu</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-label-sm text-label-sm mt-1">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm mt-1">Profile</span>
+</a>
+</nav>
+<style>
+        /* Hide scrollbar for category tabs */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+</body></html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bloom &amp; Brew Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Noto+Serif:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-high": "#eae8e3",
+                      "on-tertiary-container": "#463d56",
+                      "on-background": "#1b1c19",
+                      "tertiary": "#645a74",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed-variant": "#394b38",
+                      "surface-container-lowest": "#ffffff",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#cec1df",
+                      "on-primary-fixed-variant": "#6f3727",
+                      "surface-bright": "#fbf9f4",
+                      "primary": "#8b4e3c",
+                      "error-container": "#ffdad6",
+                      "primary-fixed-dim": "#ffb5a0",
+                      "secondary-fixed": "#d3e8ce",
+                      "on-primary": "#ffffff",
+                      "surface": "#fbf9f4",
+                      "on-primary-fixed": "#380d03",
+                      "outline": "#85736e",
+                      "secondary-container": "#d1e6cb",
+                      "tertiary-fixed": "#eaddfc",
+                      "outline-variant": "#d8c2bc",
+                      "secondary-fixed-dim": "#b8ccb3",
+                      "on-primary-container": "#693223",
+                      "on-error": "#ffffff",
+                      "inverse-on-surface": "#f2f1ec",
+                      "inverse-primary": "#ffb5a0",
+                      "on-tertiary-fixed": "#1f182e",
+                      "surface-container-low": "#f5f3ee",
+                      "surface-container": "#f0eee9",
+                      "background": "#fbf9f4",
+                      "primary-container": "#e89b86",
+                      "on-surface": "#1b1c19",
+                      "surface-tint": "#8b4e3c",
+                      "on-secondary-fixed": "#0f1f0f",
+                      "on-secondary-container": "#556852",
+                      "inverse-surface": "#30312e",
+                      "surface-variant": "#e4e2dd",
+                      "tertiary-container": "#b5a9c6",
+                      "on-tertiary-fixed-variant": "#4c435b",
+                      "primary-fixed": "#ffdbd1",
+                      "secondary": "#51634e",
+                      "on-surface-variant": "#53433f",
+                      "surface-dim": "#dbdad5",
+                      "surface-container-highest": "#e4e2dd",
+                      "on-secondary": "#ffffff",
+                      "on-error-container": "#93000a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "20px",
+                      "gutter": "24px",
+                      "container-max": "1200px",
+                      "unit": "8px",
+                      "section-gap": "80px"
+              },
+              "fontFamily": {
+                      "label-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-md": [
+                              "Be Vietnam Pro"
+                      ],
+                      "display-lg-mobile": [
+                              "Noto Serif"
+                      ],
+                      "headline-md": [
+                              "Noto Serif"
+                      ],
+                      "body-lg": [
+                              "Be Vietnam Pro"
+                      ],
+                      "display-lg": [
+                              "Noto Serif"
+                      ]
+              },
+              "fontSize": {
+                      "label-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+      </style>
+</head>
+<body class="antialiased flex flex-col min-h-screen relative pb-[80px] md:pb-0">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-surface dark:bg-surface flex items-center justify-between px-margin-mobile py-4">
+<button aria-label="menu" class="text-primary dark:text-primary-fixed-dim hover:opacity-80 transition-opacity scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md-mobile text-primary dark:text-primary-fixed-dim">Bloom &amp; Brew</h1>
+<button aria-label="shopping_bag" class="text-primary dark:text-primary-fixed-dim hover:opacity-80 transition-opacity scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</header>
+<main class="flex-grow flex flex-col gap-section-gap pt-10 md:pt-section-gap px-margin-mobile md:px-0 max-w-container-max mx-auto w-full">
+<!-- Hero Section -->
+<section class="text-center flex flex-col items-center justify-center space-y-6">
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-on-background">Bloom &amp; Brew</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md mx-auto">꽃향기와 커피가 머무는 치유의 공간</p>
+<div class="w-full max-w-sm aspect-[4/3] rounded-t-[120px] rounded-b-xl overflow-hidden shadow-[0px_10px_30px_rgba(232,155,134,0.08)] mt-8">
+<img class="w-full h-full object-cover" data-alt="A soft, beautifully lit photograph of an airy cafe space filled with lush plants and delicate floral arrangements. Natural light streams in through large windows, creating a peaceful, restorative sanctuary vibe. The color palette features warm neutral whites, soft sage greens, and gentle peach accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMqIKSROFsgW1XJY4RYE3lVYcaGtJzuZKrYSauvhQ6exAC1Rb_mkEzWoz-F0p6BNiYHcYFIxLwkfXA_B8PSNYj4Cob1vY7EB7aoi9vjgP2iqdj6pZXMA5mK4WoSZxF7lUlLA70CXHxvEYG5hKUmU3-Fvdh9gQsPa0RG88cm86GVQeexmTvtL2n0r-yqnlLtkcO8MbXhMPQN3HfU2CNXCOaIim-xzjP0kIVRqknTe07PwgbleDagPo"/>
+</div>
+</section>
+<!-- Signature Menu Section -->
+<section class="flex flex-col gap-8 md:px-gutter">
+<div class="text-center md:text-left">
+<h3 class="font-headline-md text-headline-md-mobile text-on-background">Signature Menu</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">우리의 정성이 담긴 메뉴들</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Menu Item 1 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_10px_30px_rgba(232,155,134,0.08)] flex flex-col hover:shadow-lg transition-shadow duration-300">
+<div class="aspect-square w-full relative">
+<img class="w-full h-full object-cover" data-alt="A meticulously arranged seasonal flower bouquet featuring soft pastel blooms, including peach roses and delicate sage greenery, wrapped in natural kraft paper. The setting is a rustic wooden table bathed in soft, diffused daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbuN8Z_zdIbeQeleXyXJnxID01llO-xRk09n-ifnwpXLyqHsul-RkMjIMb_I0SdzyK1UHsvLdTJv2xsPLgkYQkArdSsV33YgXvsXsMc7PXYPqvRclPvz4V36i6O2cxcNC3YNC_24Dkoq6285_kmS-q9YOcuLwuqG9yORcdTis7Sw95LWkSeLAV69uu4DxChNPAe2BTwWjip4RwFFpiTe2IwxobATXrAWYRRY-q__ody0c6dO7YXrI"/>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-white">
+<h4 class="font-headline-md text-body-lg text-on-background">Seasonal Bouquet</h4>
+<p class="font-body-md text-label-sm text-primary mb-3">계절 꽃다발</p>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-4">계절의 아름다움을 가장 잘 담아낸 시그니처 꽃다발입니다. 부드러운 색감으로 마음의 평온을 선물하세요.</p>
+<p class="font-body-md text-body-lg text-primary font-medium mt-auto">₩35,000</p>
+</div>
+</article>
+<!-- Menu Item 2 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_10px_30px_rgba(232,155,134,0.08)] flex flex-col hover:shadow-lg transition-shadow duration-300">
+<div class="aspect-square w-full relative">
+<img class="w-full h-full object-cover" data-alt="A perfectly poured Rose Latte in a ceramic mug, resting on a small saucer. The latte art is delicate, and there are scattered edible dried rose petals around the cup. The background is a soft, blurred light cafe interior with subtle peach and neutral tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-YXHGFyZrNCMJh34_b3dLZKRS0-F2P6Mbo4n_4yCPihAepc7gA9Tn5ItJ35XVITK6VA4djk-6a0wwCMtBDAxogjc0cD29PBFFzvTotjv-Nj_4_dBx_SaCgjqB2mxO0gFSW7622jgytzWjNV8ZBdTtqb1yYp3XZZCzZ6c0QUAXQu6iGPRTOK9RPKYPoZnf7HnWiXItBoFXF2REIGRXpZ0-Xkg3XTfZol-sx_I7IqinPQ5jzc50d8Y"/>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-white">
+<h4 class="font-headline-md text-body-lg text-on-background">Rose Latte</h4>
+<p class="font-body-md text-label-sm text-primary mb-3">로즈 라테</p>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-4">향긋한 장미 시럽과 부드러운 우유가 어우러진 시그니처 음료. 입안 가득 꽃향기가 퍼집니다.</p>
+<p class="font-body-md text-body-lg text-primary font-medium mt-auto">₩6,500</p>
+</div>
+</article>
+<!-- Menu Item 3 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_10px_30px_rgba(232,155,134,0.08)] flex flex-col hover:shadow-lg transition-shadow duration-300">
+<div class="aspect-square w-full relative">
+<img class="w-full h-full object-cover" data-alt="A freshly baked, golden handmade scone sitting on a vintage side plate next to a small dish of clotted cream and strawberry jam. The setting feels cozy and inviting, with a soft linen napkin in a sage green hue nearby." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCO1DqazsQnB-IKgf5IDcBD-yaE5e4i4kWT1pVrUvz9UrhOTWAGuv4gJiVTdxhtMqUztiAsE-Y6hdNqJUI-v9qHBYDAr5Gepq3m97qyuTY-93QU3bGPcRA8AH2vEO4aetxBpnVO6p6mMXOVXhlwuD278j5Wjg1FMv7fxwZmOFkCjQnU2eDZd5gTR28QXz5N8Ju0Qs09EP8IEwVk6CJn-O-Xemai6W1Jxl0FjwbLUnNuoZzLHF3jOEA"/>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-white">
+<h4 class="font-headline-md text-body-lg text-on-background">Handmade Scone</h4>
+<p class="font-body-md text-label-sm text-primary mb-3">수제 스콘</p>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-4">매일 아침 매장에서 직접 굽는 고소하고 버터 풍미 가득한 수제 스콘입니다. 커피와 완벽한 조화를 이룹니다.</p>
+<p class="font-body-md text-body-lg text-primary font-medium mt-auto">₩4,000</p>
+</div>
+</article>
+</div>
+</section>
+<!-- Business Hours Section -->
+<section class="bg-surface-container-low rounded-xl p-8 text-center flex flex-col items-center justify-center md:mx-gutter mb-section-gap border border-surface-variant">
+<span class="material-symbols-outlined text-secondary mb-4 text-4xl" data-icon="schedule" data-weight="fill" style="font-variation-settings: 'FILL' 1;">schedule</span>
+<h3 class="font-headline-md text-headline-md-mobile text-on-background mb-4">Business Hours</h3>
+<p class="font-body-md text-body-lg text-on-surface-variant font-medium">Tue-Sun: 11:00 - 20:00</p>
+<p class="font-body-md text-body-md text-secondary mt-2">(Mon Closed)</p>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 backdrop-blur-md bg-white/80 dark:bg-surface-container-highest/80 shadow-[0px_-10px_30px_rgba(232,155,134,0.08)] flex justify-around items-center h-16 px-4 pb-safe">
+<a class="flex flex-col items-center justify-center bg-primary-container/20 text-on-primary-container rounded-full px-4 py-1 scale-90 duration-150 group" href="#">
+<span class="material-symbols-outlined" data-icon="home" data-weight="fill" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-label-sm mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors scale-90 duration-150 group" href="#">
+<span class="material-symbols-outlined" data-icon="local_cafe">local_cafe</span>
+<span class="font-label-sm text-label-sm mt-1">Menu</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors scale-90 duration-150 group" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span class="font-label-sm text-label-sm mt-1">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors scale-90 duration-150 group" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm mt-1">Profile</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="w-full mt-section-gap bg-surface-container-low dark:bg-surface-container flex flex-col items-center gap-4 py-10 px-margin-mobile text-center md:pb-10 pb-24">
+<div class="font-headline-md text-headline-md text-primary mb-2">Bloom &amp; Brew</div>
+<div class="flex gap-6 mb-4">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors opacity-80" href="#">Our Story</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors opacity-80" href="#">Contact Us</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors opacity-80" href="#">Privacy</a>
+</div>
+<p class="font-body-md text-body-md text-secondary dark:text-secondary-fixed opacity-80">© 2024 Bloom &amp; Brew Sanctuary</p>
+</footer>
+</body></html>
